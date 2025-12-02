@@ -1,7 +1,3 @@
-# Папки с данными
-input/
-output/
-
 # Python
 __pycache__/
 *.py[cod]
@@ -24,4 +20,8 @@ ENV/
 # OS
 .DS_Store
 Thumbs.db
+
+# Данные (игнорируются в подпапках через их собственные .gitignore)
+input/
+output/
 
